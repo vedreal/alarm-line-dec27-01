@@ -81,3 +81,12 @@ Gate: one line, 1–160 characters, written to /output/entry.txt.
 "Nine more minutes, no shower. Eighteen, no breakfast. Don't make me do the math on lunch."
 89 chars, one line, deadpan, no stage directions, spoken straight at the clock,
 and the whole losing negotiation happens inside the line.
+
+## Reviser pass (2026-12-27)
+Re-tested the winner against the rubric and two variants: spelling out the
+third cost ("Twenty-seven and I'm eating lunch in the car") is more specific
+but awake and explanatory, losing criteria 4-5; adding "please" softens the
+deadpan bargain. Kept the winner verbatim. Hardened `main.py` validation to
+reject padding and carriage returns as well as newlines, then re-ran the
+program: `/output/entry.txt` holds exactly the one 89-character line, gate
+pass.
